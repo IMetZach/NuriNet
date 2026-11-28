@@ -1,0 +1,9 @@
+{
+  "name": "NuriNet",
+  "repositoryDependencies": [
+    "github.com/IMetZach/NuriMeta",
+    "github.com/IMetZach/NuriMat",
+    "github.com/IMetZach/NuriX"
+  ],
+  "install": "[ ! -d '/agent/repos/NuriNet' ] || cd '/agent/repos/NuriNet' || exit $?\nbash .cursor/install.sh"
+}
