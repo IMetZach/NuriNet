@@ -30,9 +30,30 @@ for repo in NuriMeta NuriMat NuriX; do
   fi
 done
 
-# Warm the module cache. Tests and builds stay out of install.
-for repo in NuriMat NuriX; do
-  if [ -f "${parent}/${repo}/go.mod" ]; then
-    (cd "${parent}/${repo}" && go mod download)
+# make run builds the binary and then starts the terminal UI, which waits
+# for a person. Install uses make build, then copies the binary onto PATH.
+install_terminal_app() {
+  local repo="$1"
+  local app="$2"
+  local dir="${parent}/${repo}"
+  if [ ! -f "${dir}/Makefile" ]; then
+    echo "skip ${app}: ${dir} has no Makefile" >&2
+    return 0
   fi
-done
+  if [ ! -d "${dir}/cmd/${app}" ]; then
+    echo "skip ${app}: ${dir}/cmd/${app} is not in the repository, so make build has nothing to compile" >&2
+    return 0
+  fi
+  (cd "${dir}" && go mod download && make build)
+  local dest="/usr/local/lib/${app}"
+  sudo mkdir -p "${dest}"
+  sudo install -m 0755 "${dir}/bin/${app}" "${dest}/${app}"
+  if [ -f "${dir}/VERSION" ]; then
+    sudo install -m 0644 "${dir}/VERSION" "${dest}/VERSION"
+  fi
+  sudo ln -sfn "${dest}/${app}" "/usr/local/bin/${app}"
+  echo "installed ${app} -> /usr/local/bin/${app}"
+}
+
+install_terminal_app NuriMat nurimat
+install_terminal_app NuriX nurix
