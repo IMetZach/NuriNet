@@ -56,6 +56,6 @@ Notable changes to this repository are in [CHANGELOG.md](CHANGELOG.md). How to k
 
 ## Where the pieces live
 
-This repository is MIT. The license text is [LICENSE](LICENSE). Each app repository keeps its own license file.
+The apps are free software, GPL-3.0-or-later.
 
 [NuriMeta](https://github.com/IMetZach/NuriMeta) holds the names, the roadmap, and the rules for people changing the suite. Application code stays in each app's own repository. This repository is the front door.

@@ -5,7 +5,7 @@
 - **Repository:** `github.com/IMetZach/NuriNet`
 - **Role:** suite front door. Product page and Discussions for every NuriNet app. Application code lives in the app repositories.
 - **Bible:** [NuriMeta](https://github.com/IMetZach/NuriMeta). Names, license, versioning, and packaging live there.
-- **License:** MIT. The text is the root `LICENSE` file.
+- **License:** GPL-3.0-or-later. The text is the root `LICENSE` file. Do not relicense this repository in a changelog or docs change.
 - **Changelog:** root `CHANGELOG.md`. Running-log rules are below and in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 NuriNet is not a Go module. Do not add `go.mod`, application source, or a `VERSION` file here.

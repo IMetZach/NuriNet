@@ -2,7 +2,7 @@
 
 NuriNet is the suite front door: the product page and [Discussions](https://github.com/IMetZach/NuriNet/discussions) for every app. Application code lives in each app's own repository. Names, license, versioning, and packaging rules live in [NuriMeta](https://github.com/IMetZach/NuriMeta).
 
-This repository is MIT. See [LICENSE](LICENSE).
+This repository is GPL-3.0-or-later. See [LICENSE](LICENSE). Do not change the license in a changelog or docs pull request.
 
 ## Changelog
 
@@ -18,7 +18,7 @@ This repository is MIT. See [LICENSE](LICENSE).
 ## Pull requests
 
 - Open the pull request against `main`.
-- Keep the change to this repository's docs, license, Cloud Agent install, and changelog unless the owner asks for more.
+- Keep the change to this repository's docs, Cloud Agent install, and changelog unless the owner asks for more. Leave `LICENSE` as it is on `main`.
 - Do not add `go.mod` or application source here. Suite Go modules live in the app repositories and share one major.minor `go` line, documented in [NuriMeta conventions](https://github.com/IMetZach/NuriMeta/blob/main/docs/conventions.md#go-version).
 - Do not tag a release from a documentation pull request.
 

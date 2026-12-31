@@ -16,7 +16,7 @@ NuriNet has no version tags yet. Until the first tag, notable changes stay under
 
 ### Changed
 
-- This repository is released under the MIT License. The product page names MIT.
+- The README now points at the changelog and at the notes for keeping that running log.
 - The Cloud Agent install builds the terminal apps with `make build` and puts each binary on `PATH`. NuriX is skipped while `cmd/nurix` is missing from that repository. ([#3](https://github.com/IMetZach/NuriNet/pull/3))
 - The README is the suite product page: NuriX, NuriMat, NuriWire, and SoriPulse, the shared feel, Discussions on this repository, and NuriMeta for names and rules. ([#1](https://github.com/IMetZach/NuriNet/pull/1))
 
