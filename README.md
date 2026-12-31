@@ -50,8 +50,12 @@ Use [Discussions](https://github.com/IMetZach/NuriNet/discussions).
 
 That includes NuriX, NuriMat, and the apps that are still only names. Start the thread here. A separate conversation on each project splits the suite apart.
 
+## Changelog
+
+Notable changes to this repository are in [CHANGELOG.md](CHANGELOG.md). How to keep that running log is in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Where the pieces live
 
-The apps are free software, GPL-3.0-or-later.
+This repository is MIT. The license text is [LICENSE](LICENSE). Each app repository keeps its own license file.
 
 [NuriMeta](https://github.com/IMetZach/NuriMeta) holds the names, the roadmap, and the rules for people changing the suite. Application code stays in each app's own repository. This repository is the front door.
